@@ -1,38 +1,66 @@
-.App {
-  text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+/* ========== Global Responsive Layout ========== */
+.app-wrapper {
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  min-height: 100vh;
+  background-color: #f9fafc;
+  font-family: "Inter", sans-serif;
 }
 
-.App-link {
-  color: #61dafb;
+/* Main Content Area */
+.app-main-content {
+  flex: 1;
+  padding: 1rem 2rem;
+  transition: padding 0.3s ease;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+/* ========== Responsive Adjustments ========== */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .app-main-content {
+    padding: 1rem;
   }
-  to {
-    transform: rotate(360deg);
+}
+
+/* Mobile Devices */
+@media (max-width: 768px) {
+  .app-wrapper {
+    flex-direction: column;
+  }
+
+  .app-main-content {
+    padding: 0.8rem;
+  }
+
+  /* Optional: Make Navbar sticky for mobile */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+}
+
+/* Small Mobile Devices (≤480px) */
+@media (max-width: 480px) {
+  .app-main-content {
+    padding: 0.5rem;
+  }
+
+  h1, h2, h3 {
+    font-size: 1rem;
+  }
+
+  table {
+    font-size: 0.8rem;
+  }
+
+  .summary-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1rem;
+  }
+
+  .summary-card {
+    width: 100% !important;
   }
 }

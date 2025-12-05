@@ -1,0 +1,167 @@
+.quote-container {
+  background: #ffffff; /* pure white background */
+  min-height: 100vh;
+  padding: 20px 40px;
+  font-family: "Poppins", sans-serif;
+  color: #000; /* black text */
+}
+
+/* Toolbar Buttons */
+.toolbar {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.toolbar button {
+  margin: 0 6px;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: #198754; /* green */
+  color: white;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.toolbar button:hover {
+  background: #157347;
+}
+
+.save-btn {
+  background: #007bff !important; /* blue for save */
+}
+.save-btn:hover {
+  background: #0056b3 !important;
+}
+
+/* Company Header */
+.company-header {
+  text-align: center;
+  margin-bottom: 20px;
+  background: #ffffff; /* ensure white */
+  padding: 10px 0;
+}
+
+.logo-center-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.company-logo-centered {
+  width: 180px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.company-details-centered h2 {
+  color: #198754; /* green heading */
+  margin: 8px 0 6px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.company-details-centered p {
+  margin: 3px 0;
+  font-size: 14px;
+  color: #000;
+}
+
+/* Ref & Date */
+.ref-date {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  font-size: 14px;
+  color: #000;
+  background: #ffffff;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+  background: #ffffff;
+  border: 1px solid #ccc;
+  box-shadow: none; /* remove shadow to match white theme */
+}
+
+th,
+td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+  color: #000;
+  background: #ffffff;
+}
+
+th {
+  background: #198754; /* green heading */
+  color: white;
+  text-transform: uppercase;
+}
+
+.po-title {
+  background: #145a32 !important;
+  font-size: 18px;
+  letter-spacing: 1px;
+  color: white;
+}
+
+.no-data {
+  color: #555;
+  text-align: center;
+  background: #ffffff;
+}
+
+/* Purchase Section */
+.purchase-section {
+  background: #ffffff; /* ensure white */
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  color: #000;
+}
+
+/* Terms Section */
+.terms-section {
+  margin-top: 20px;
+  background: #ffffff;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.terms-section h3 {
+  text-align: center;
+  color: #198754; /* green heading */
+  margin-bottom: 10px;
+}
+
+.terms-text {
+  white-space: pre-wrap;
+  background: #ffffff; /* white background */
+  padding: 15px;
+  border-radius: 6px;
+  color: #000;
+  border: 1px solid #ddd;
+}
+
+.terms-editor {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-family: inherit;
+  color: #000;
+  background: #ffffff;
+}
+
+/* Success Message */
+.submit-success {
+  text-align: center;
+  color: #198754;
+  font-weight: bold;
+  margin-top: 15px;
+}

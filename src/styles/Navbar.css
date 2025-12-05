@@ -1,0 +1,36 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0d47a1;
+  color: #fff;
+  padding: 10px 20px;
+}
+
+.logo-text {
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.navbar-center {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-tab {
+  background: transparent;
+  color: #fff;
+  border: none;
+  font-size: 0.95rem;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nav-tab.active,
+.nav-tab:hover {
+  background: #1976d2;
+}

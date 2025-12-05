@@ -1,0 +1,125 @@
+.beneficiation-card {
+  padding: 20px;
+  background: var(--bg-color, #fff);
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  margin: 20px;
+}
+
+.beneficiation-header {
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+}
+
+.beneficiation-header h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+}
+
+.project-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.tab-row {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.tab-btn {
+  padding: 8px 18px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  background: #f8f9fa;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.tab-btn.active {
+  background: #007bff;
+  color: white;
+  border-color: #007bff;
+}
+
+.execution-form .form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.form-field label {
+  display: block;
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 4px;
+}
+
+.form-field input,
+.form-field select {
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.evm-box {
+  margin-top: 20px;
+  background: #f5f5f5;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.evm-stats {
+  margin: 6px 0;
+  font-size: 14px;
+}
+
+.small-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.commercial-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.action-btn {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.action-btn.selected,
+.action-btn:hover {
+  background: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+
+.hint-text {
+  color: #666;
+  text-align: center;
+  padding: 30px;
+  font-size: 14px;
+}
+
+.document-card {
+  background: #f8f8f8;
+  padding: 20px;
+  border-radius: 8px;
+}

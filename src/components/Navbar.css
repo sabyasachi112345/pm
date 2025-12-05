@@ -1,0 +1,97 @@
+/* General Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background-color: #1f2937; /* dark gray */
+  color: white;
+  position: relative;
+  z-index: 1000;
+}
+
+.navbar-left .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #fff;
+  text-decoration: none;
+}
+
+.navbar-center {
+  display: flex;
+  gap: 12px;
+}
+
+.navbar-center button.nav-tab {
+  background: transparent;
+  border: none;
+  color: #ccc;
+  font-size: 0.95rem;
+  padding: 6px 10px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.navbar-center button.nav-tab:hover,
+.navbar-center button.nav-tab.active {
+  background-color: #374151;
+  color: #fff;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.navbar-right .social-icons a {
+  color: #ccc;
+  margin-left: 8px;
+  transition: color 0.2s;
+}
+
+.navbar-right .social-icons a:hover {
+  color: #1da1f2; /* twitter blue for hover, can change per icon */
+}
+
+/* Mobile Menu Button */
+.mobile-menu-btn {
+  display: none;
+  background: transparent;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+/* Mobile Responsiveness */
+@media screen and (max-width: 768px) {
+  .navbar-center {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background-color: #1f2937;
+    flex-direction: column;
+    display: none;
+    padding: 10px 0;
+  }
+
+  .navbar-center.open {
+    display: flex;
+  }
+
+  .navbar-center button.nav-tab {
+    width: 100%;
+    justify-content: center;
+    padding: 10px 0;
+    font-size: 1rem;
+  }
+
+  .mobile-menu-btn {
+    display: block;
+  }
+}
